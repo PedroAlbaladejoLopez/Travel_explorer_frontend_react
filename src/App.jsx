@@ -5,7 +5,8 @@ function App() {
 
   return (
     <>
-      <DestinationCard />
+      <DestinationCard name="Roma" image="./roma_italia.jpg" title="Roma" location="Italia - Europa"
+        description="Ciudad histórica conocida por sus monumentos y su cultura." />
     </>
   )
 }
