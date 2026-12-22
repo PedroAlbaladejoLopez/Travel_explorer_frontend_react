@@ -1,0 +1,18 @@
+h1{
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.description {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: #d11515;
+}
+.roma-image{
+  display: block;
+  margin: 2rem auto;
+  max-width: 80%;
+  height: auto;
+}
