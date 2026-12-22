@@ -1,0 +1,15 @@
+.panel {
+    border: 1px solid #6f0d88;
+    border-radius: 8px;
+    padding: 16px;
+    width: 90%;
+    margin: 5%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #e8c4f1;
+    text-align: center;
+}
+
+.panel-destinations {
+    display: flex;
+}
+

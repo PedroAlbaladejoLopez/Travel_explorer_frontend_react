@@ -1,10 +1,11 @@
 .activity-card {
-      border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 16px;
-  max-width: 300px;
-  margin: 2rem auto;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    max-width: 300px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
 }
 
 .activity-image-container {
@@ -35,19 +36,20 @@
     font: 14px Arial;
 }
 
-.activity-duration{
+.activity-duration {
     padding: 0.5rem;
     background-color: #dcbafc;
     border-radius: 4px;
     font-weight: bold;
 }
 
-.activity-price{
+.activity-price {
     padding: 0.5rem;
     background-color: #a9e6c9;
     border-radius: 4px;
     font-weight: bold;
 }
+
 .activity-details {
     display: flex;
     justify-content: space-between;
