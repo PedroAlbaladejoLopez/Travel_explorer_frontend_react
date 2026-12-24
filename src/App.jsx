@@ -2,22 +2,20 @@ import './App.css'
 import DestinationCard from './components/DestinationCard'
 import ActivityCard from './components/ActivityCard'
 import Panel from './components/Panel'
+import Destination from './models/Destination'
 
-const destination = {
-  name: "Roma",
-  image: "./roma_italia.jpg",
-  title: "Roma",
-  location: "Italia - Europa",
-  description: "Ciudad histórica conocida por sus monumentos y su cultura."
-}
-
-const destination2 = {
-  name: "Kioto",
-  image: "./kioto.jpg",
-  title: "Kioto",
-  location: "Japón - Asia",
-  description: "Ciudad histórica conocida por sus templos y jardines tradicionales."
-}
+const destination = new Destination(
+  "Roma",
+  "./roma_italia.jpg",
+  "Italia - Europa",
+  "Ciudad histórica conocida por sus monumentos y su cultura."
+)
+const destination2 = new Destination(
+  "Kioto",
+  "./kioto.jpg",
+  "Japón - Asia",
+  "Ciudad histórica conocida por sus templos y jardines tradicionales."
+)
 
 const activity = {
   name: "Visita al Coliseo",
@@ -29,24 +27,14 @@ const activity = {
 
 
 function App() {
-
-
   return (
     <>
       <Panel>
         <DestinationCard
-          name={destination.name}
-          image={destination.image}
-          title={destination.title}
-          location={destination.location}
-          description={destination.description}
+          destination={destination}
         />
         <DestinationCard
-          name={destination2.name}
-          image={destination2.image}
-          title={destination2.title}
-          location={destination2.location}
-          description={destination2.description}
+          destination={destination2}
         />
 
         <ActivityCard

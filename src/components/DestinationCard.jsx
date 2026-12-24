@@ -1,16 +1,17 @@
 import './DestinationCard.css'
 
-function DestinationCard({image, title, location, description}) {
+function DestinationCard({destination}) {
+
     return (
         <div className="destination-card">
             <div className="destination-image-container">
-                <img className="destination-image" src={image} alt={title} />
+                <img className="destination-image" src={destination.image} alt={destination.name} />
             </div>
             <div className="destination-content">
                 <div className="destination-text">
-                    <h2 className="destination-title">{title}</h2>
-                    <p className="destination-location">{location}</p>
-                    <p className="destination-description">{description}</p>
+                    <h2 className="destination-name">{destination.name}</h2>
+                    <p className="destination-location">{destination.location}</p>
+                    <p className="destination-description">{destination.description}</p>
                 </div>
                 <hr />
                 <div className="destination-options">
