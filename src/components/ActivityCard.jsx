@@ -1,18 +1,18 @@
 import './ActivityCard.css'
 
-function ActivityCard({name, image, description, duration, price}) {
+function ActivityCard({activity}) {
     return (
         <div className="activity-card">
             <div className="activity-image-container">
-                <img className="activity-image" src={image} alt={name} />
+                <img className="activity-image" src={activity.image} alt={activity.name} />
             </div>
             <div className="activity-content">
-                <h2 className="activity-name">{name}</h2>
-                <p className="activity-description">{description}</p>
+                <h2 className="activity-name">{activity.name}</h2>
+                <p className="activity-description">{activity.description}</p>
                 <hr />
                 <div className="activity-details">
-                <p className="activity-duration">Duración: {duration}</p>
-                <p className="activity-price">Precio: {price}</p>
+                <p className="activity-duration">Duración: {activity.duration}</p>
+                <p className="activity-price">Precio: {activity.price}</p>
                 </div>
             </div>
         </div>
