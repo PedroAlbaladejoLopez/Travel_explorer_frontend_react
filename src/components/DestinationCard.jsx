@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './DestinationCard.css'
 
 function DestinationCard({destination}) {
@@ -8,6 +8,21 @@ function DestinationCard({destination}) {
     const toggleFavorito = () => {
         setIsFavorito(prev => !prev);
     }
+
+    useEffect(() => {
+        console.log(`DestinationCard updated for: ${destination.name}`);
+    }); 
+
+    useEffect(() => {
+        console.log(`DestinationCard mounted for: ${destination.name}`);
+    }, []);
+    
+    useEffect(() => {
+        console.log(`Favorito status changed: ${isFavorito} for: ${destination.name}`);
+    }, [isFavorito]);
+
+  
+
 
     return (
         <div className="destination-card">
