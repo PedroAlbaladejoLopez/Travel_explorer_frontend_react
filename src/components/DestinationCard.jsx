@@ -1,10 +1,20 @@
+import { useState } from 'react'
 import './DestinationCard.css'
 
 function DestinationCard({destination}) {
 
+    const [isFavorito, setIsFavorito] = useState(false);
+
+    const toggleFavorito = () => {
+        setIsFavorito(prev => !prev);
+    }
+
     return (
         <div className="destination-card">
             <div className="destination-image-container">
+                <button className="favorito-button" onClick={toggleFavorito}>
+                    {isFavorito ? "♥" : "♡"}
+                </button>
                 <img className="destination-image" src={destination.image} alt={destination.name} />
             </div>
             <div className="destination-content">
