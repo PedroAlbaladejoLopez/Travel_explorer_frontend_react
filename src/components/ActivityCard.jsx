@@ -1,6 +1,10 @@
+import { act } from 'react'
 import './ActivityCard.css'
 
 function ActivityCard({activity}) {
+    if (activity.isBorrado) {
+        return null;
+    }
     return (
         <div className="activity-card">
             <div className="activity-image-container">
@@ -11,8 +15,8 @@ function ActivityCard({activity}) {
                 <p className="activity-description">{activity.description}</p>
                 <hr />
                 <div className="activity-details">
-                <p className="activity-duration">Duración: {activity.duration}</p>
-                <p className="activity-price">Precio: {activity.price}</p>
+                <p className="activity-duration">Duración: {activity.duration > 120 ? "larga duración" : activity.duration + " min"}</p>
+                <p className="activity-price">Precio: {activity.price === 0 ? "Gratis" : activity.price + " €"}</p>
                 </div>
             </div>
         </div>

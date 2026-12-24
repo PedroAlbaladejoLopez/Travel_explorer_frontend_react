@@ -21,9 +21,10 @@ const activity = new Activity(
   "Visita al Coliseo",
   "./visita_coliseo.jpg",
   "Famoso anfiteatro romano ubicado en el centro de Roma.",
-  "90 min",
-  "18€"
+  190,
+  0
 )
+//activity.borrar()
 
 
 function App() {

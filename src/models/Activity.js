@@ -5,6 +5,10 @@ class Activity {
         this.description = description;
         this.duration = duration;
         this.price = price;
+        this.isBorrado = false;
+    }
+    borrar() {
+        this.isBorrado = true;
     }
 }
 
