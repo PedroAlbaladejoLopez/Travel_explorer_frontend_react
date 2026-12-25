@@ -21,8 +21,8 @@ const activity = new Activity(
   "Visita al Coliseo",
   "./visita_coliseo.jpg",
   "Famoso anfiteatro romano ubicado en el centro de Roma.",
-  190,
-  0
+  120,
+  15
 )
 //activity.borrar()
 
