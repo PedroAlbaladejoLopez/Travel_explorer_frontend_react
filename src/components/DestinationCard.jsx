@@ -21,8 +21,12 @@ function DestinationCard({destination}) {
         console.log(`Favorito status changed: ${isFavorito} for: ${destination.name}`);
     }, [isFavorito]);
 
-  
-
+    useEffect(() => {
+          document.title = isFavorito ? `${destination.name} - Favorito` : `Travel Explorer`;
+        return () => {
+            document.title = 'Travel Explorer';
+        }
+    }, [isFavorito]);
 
     return (
         <div className="destination-card">
