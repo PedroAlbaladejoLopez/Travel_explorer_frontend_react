@@ -6,12 +6,14 @@ import Destination from './models/Destination'
 import Activity from './models/Activity'
 
 const destination = new Destination(
+  1,
   "Roma",
   "./roma_italia.jpg",
   "Italia - Europa",
   "Ciudad histórica conocida por sus monumentos y su cultura."
 )
 const destination2 = new Destination(
+  2,
   "Kioto",
   "./kioto.jpg",
   "Japón - Asia",
@@ -35,6 +37,7 @@ function App() {
       <Panel>
         {destinations.map((dest) => (
           <DestinationCard
+            key={dest.id}
             destination={dest}
           />
         ))}
