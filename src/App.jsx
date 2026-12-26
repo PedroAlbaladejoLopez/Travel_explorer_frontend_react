@@ -17,6 +17,8 @@ const destination2 = new Destination(
   "Japón - Asia",
   "Ciudad histórica conocida por sus templos y jardines tradicionales."
 )
+const destinations = [destination, destination2]
+
 const activity = new Activity(
   "Visita al Coliseo",
   "./visita_coliseo.jpg",
@@ -31,13 +33,11 @@ function App() {
   return (
     <>
       <Panel>
-        <DestinationCard
-          destination={destination}
-        />
-        <DestinationCard
-          destination={destination2}
-        />
-
+        {destinations.map((dest) => (
+          <DestinationCard
+            destination={dest}
+          />
+        ))}
         <ActivityCard
         activity={activity}
       />
