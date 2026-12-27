@@ -1,7 +1,6 @@
 import './App.css'
-import DestinationCard from './components/DestinationCard'
-import ActivityCard from './components/ActivityCard'
-import Panel from './components/Panel'
+import DestinationCard from './components/Destinations/DestinationCard'
+import DestinationList from './components/Destinations/DestinationList'
 import Destination from './models/Destination'
 import Activity from './models/Activity'
 
@@ -34,17 +33,14 @@ const activity = new Activity(
 function App() {
   return (
     <>
-      <Panel>
+      <DestinationList destinations={destinations}>
         {destinations.map((dest) => (
           <DestinationCard
             key={dest.id}
             destination={dest}
           />
         ))}
-        <ActivityCard
-        activity={activity}
-      />
-      </Panel>
+      </DestinationList>
     </>
   )
 }
