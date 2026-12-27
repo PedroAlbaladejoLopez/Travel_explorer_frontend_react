@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import './DestinationCard.css'
 
-function DestinationCard({destination}) {
+function DestinationCard({destination, onRemove}) {
 
     const [isFavorito, setIsFavorito] = useState(false);
 
@@ -34,6 +34,7 @@ function DestinationCard({destination}) {
                 <button className="favorito-button" onClick={toggleFavorito}>
                     {isFavorito ? "♥" : "♡"}
                 </button>
+                <button onClick={onRemove}>Eliminar</button>
                 <img className="destination-image" src={destination.image} alt={destination.name} />
             </div>
             <div className="destination-content">

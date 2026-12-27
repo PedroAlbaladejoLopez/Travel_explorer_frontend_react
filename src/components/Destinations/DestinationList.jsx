@@ -14,7 +14,7 @@ function DestinationList({ destinations }) {
     );
 
     const destination = new Destination(
-        Date.now,
+        Date.now(),
         "Nuevo Destino",
         "./nuevo_destino.jpg",
         "País - Continente",
@@ -24,7 +24,10 @@ function DestinationList({ destinations }) {
     const addDestination = () => {
         setDestinations([...destinationsState, destination]);
     };
-    
+
+    const removeDestination = (id) => {
+        setDestinations(destinationsState.filter((dest) => dest.id !== id));
+    };
 
     return (
         <div>
@@ -37,10 +40,9 @@ function DestinationList({ destinations }) {
             <button onClick={addDestination}>Agregar destino</button>
             <div className="destination-list">
                 {filteredDestinations.map((dest) => (
-                    <DestinationCard key={dest.id} destination={dest} />
+                    <DestinationCard key={dest.id} destination={dest} onRemove={() => removeDestination(dest.id)} />
                 ))}
             </div>
-
         </div>
     );
 }
