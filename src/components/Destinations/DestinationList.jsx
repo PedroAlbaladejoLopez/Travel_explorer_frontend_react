@@ -1,13 +1,30 @@
 import './DestinationList.css';
 import DestinationCard from './DestinationCard';
 import { useState } from 'react';
+import Destination from '../../models/Destination';
 
 function DestinationList({ destinations }) {
+
+    const [destinationsState, setDestinations] = useState(destinations);
+
     const [search, setSearch] = useState('');
 
-    const filteredDestinations = destinations.filter((dest) =>
+    const filteredDestinations = destinationsState.filter((dest) =>
         dest.name.toLowerCase().includes(search.toLowerCase())
     );
+
+    const destination = new Destination(
+        Date.now,
+        "Nuevo Destino",
+        "./nuevo_destino.jpg",
+        "País - Continente",
+        "Descripción del nuevo destino."
+    );
+
+    const addDestination = () => {
+        setDestinations([...destinationsState, destination]);
+    };
+    
 
     return (
         <div>
@@ -17,6 +34,7 @@ function DestinationList({ destinations }) {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
             />
+            <button onClick={addDestination}>Agregar destino</button>
             <div className="destination-list">
                 {filteredDestinations.map((dest) => (
                     <DestinationCard key={dest.id} destination={dest} />
