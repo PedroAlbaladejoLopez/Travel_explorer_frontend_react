@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react'
+import { useNavigate } from 'react-router-dom'
 import './DestinationCard.css'
 
 function DestinationCard({ destination, onRemove, onEdit }) {
+    const navigate = useNavigate();
 
     const [isFavorito, setIsFavorito] = useState(false);
 
@@ -20,6 +22,9 @@ function DestinationCard({ destination, onRemove, onEdit }) {
     const handleSaveEdit = (updatedDestination) => {
         setEditedDestination(updatedDestination);
         onEdit(updatedDestination);
+    };
+    const navigateDestinationDetail = () => {
+        navigate(`/destinations/${destination.id}`);
     };
 
     useEffect(() => {
@@ -73,7 +78,7 @@ function DestinationCard({ destination, onRemove, onEdit }) {
                 <hr />
                 {/* Opciones de actividades en el destino (por implementar) */}
                 <div className="destination-options">
-                    <a className="destination-activities-link" href="#">Ver actividades</a>
+                    <button className="destination-detail-button" onClick={navigateDestinationDetail}>Ver detalle</button>
                 </div>
 
                 {/* Formulario de edición del destino */}

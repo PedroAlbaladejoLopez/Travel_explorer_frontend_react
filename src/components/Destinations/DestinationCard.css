@@ -155,3 +155,14 @@ textarea{
   border: 1px solid #ccc;
   border-radius: 4px;
 }
+.destination-detail-button {
+  display: block;
+  justify-content: flex-end;
+  margin-top: 8px;
+  background-color: #23a523;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}

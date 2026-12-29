@@ -2,7 +2,8 @@
     background-color: #0e3052;
     padding: 1rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    color: white;
+    display: flex;
+    align-items: center;
 }
 
 .header-title {
@@ -14,14 +15,36 @@
 .header-link {
     color: white;
     font-family: bold Calibri, sans-serif;
+    font-size: 1rem;
     text-decoration: none;
     margin-right: 1rem;
     padding: 0.5rem 1rem;
+    background-color: transparent;
+    border: none;
 }
 
 .header-logo {
     color: white;
     text-decoration: none;
+
+}
+.header-logo-container {
+    display: flex;
+    align-items: center;
+    width: 20%;
+    height: 100%;
+}
+
+.header-icon {
+    height: auto;
+    width: 100%;
+}
+
+.header-center-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
 }
 
 .header-link:hover {
@@ -41,4 +64,9 @@ header nav a.active {
     font-weight: bold;
     border-radius: 5px;
     padding: 0.5rem 1rem;
+}
+.login-area{
+    width:20%;
+    display: flex;
+    justify-content: flex-end;  
 }
