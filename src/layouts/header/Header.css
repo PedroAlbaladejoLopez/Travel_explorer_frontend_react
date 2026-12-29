@@ -1,0 +1,30 @@
+.header {
+    background-color: #0e3052;
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.header-title {
+    margin: 0;
+    font-size: 2rem;
+    font-family: Calibri, sans-serif;
+}
+
+.header-link {
+    color: white;
+    font-family: bold Calibri, sans-serif;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+.header-link:hover {
+    text-decoration: underline;
+    color: rgb(83, 186, 226)
+}
+
+.header-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}

@@ -37,13 +37,15 @@ function DestinationList({ destinations }) {
 
     return (
         <div>
-            <input
-                type="text"
-                placeholder="Buscar destino..."
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-            />
-            <button onClick={addDestination}>Agregar destino</button>
+            <div className="search-create-container">
+                <input
+                    type="text"
+                    placeholder="Buscar destino..."
+                    value={search}
+                    onChange={(e) => setSearch(e.target.value)}
+                />
+                <button onClick={addDestination}>Agregar destino</button>
+            </div>
             <div className="destination-list">
                 {filteredDestinations.map((dest) => (
                     <DestinationCard key={dest.id} destination={dest} onRemove={() => removeDestination(dest.id)} onEdit={editDestination} />
