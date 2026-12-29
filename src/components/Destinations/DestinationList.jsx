@@ -29,6 +29,12 @@ function DestinationList({ destinations }) {
         setDestinations(destinationsState.filter((dest) => dest.id !== id));
     };
 
+    const editDestination = (updatedDestination) => {
+        setDestinations(destinationsState.map((dest) =>
+            dest.id === updatedDestination.id ? updatedDestination : dest
+        ));
+    };
+
     return (
         <div>
             <input
@@ -40,7 +46,7 @@ function DestinationList({ destinations }) {
             <button onClick={addDestination}>Agregar destino</button>
             <div className="destination-list">
                 {filteredDestinations.map((dest) => (
-                    <DestinationCard key={dest.id} destination={dest} onRemove={() => removeDestination(dest.id)} />
+                    <DestinationCard key={dest.id} destination={dest} onRemove={() => removeDestination(dest.id)} onEdit={editDestination} />
                 ))}
             </div>
         </div>
