@@ -1,16 +1,17 @@
 import './Header.css';
+import { NavLink } from 'react-router-dom';
 
 function Header() {
     return (
         <header className="header">
 
-            <h1 className="header-title">Travel Explorer</h1>
+            <h1 className="header-title"><NavLink to="/" className="header-logo">Travel Explorer</NavLink></h1>
 
             <nav className="header-nav">
-                <a className="header-link" href="#">Inicio</a>
-                <a className="header-link" href="#">Destinos</a>
-                <a className="header-link" href="#">Actividades</a>
-                <a className="header-link" href="#">Mis viajes</a>
+                <NavLink className="header-link" to="/">Inicio</NavLink>
+                <NavLink className="header-link" to="/destinations">Destinos</NavLink>
+                <NavLink className="header-link" to="/activities">Actividades</NavLink>
+                <NavLink className="header-link" to="/my-trips">Mis viajes</NavLink>
             </nav>
 
         </header>

@@ -16,6 +16,12 @@
     font-family: bold Calibri, sans-serif;
     text-decoration: none;
     margin-right: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.header-logo {
+    color: white;
+    text-decoration: none;
 }
 
 .header-link:hover {
@@ -27,4 +33,12 @@
     display: flex;
     justify-content: center;
     margin-top: 1rem;
+}
+
+header nav a.active {
+    background-color: #dbeafe;
+    color: #2563eb;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
 }
