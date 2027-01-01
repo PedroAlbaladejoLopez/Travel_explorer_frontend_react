@@ -17,8 +17,10 @@ function DestinationList({ destinations }) {
         Date.now(),
         "Nuevo Destino",
         "./nuevo_destino.jpg",
-        "País - Continente",
-        "Descripción del nuevo destino."
+        "País",
+        "Ciudad",
+        "Descripción del nuevo destino.",
+        true
     );
 
     const addDestination = () => {

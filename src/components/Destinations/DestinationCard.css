@@ -166,3 +166,20 @@ textarea{
   border-radius: 4px;
   cursor: pointer;
 }
+.destination-detail-button:hover {
+  display: block;
+  justify-content: flex-end;
+  margin-top: 8px;
+  background-color: #1a771a;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.ue-checkbox {
+  margin-left: 8px;
+}
+.destination-ue-checkbox {
+  display: flex;
+}
